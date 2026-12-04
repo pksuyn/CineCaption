@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# Build output
+build/
+*.app
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Personal work files: never commit real subtitles, media or project saves
+*.cinecaption.json
+*.srt
+!샘플.srt
+*.vtt
+*.smi
+*.ass
+*.wav
+*.mp3
+*.mp4
+*.mkv
+*.mov
+
+# Secrets
+.env
+.env.*
