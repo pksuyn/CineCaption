@@ -22,7 +22,7 @@ Use it only with subtitle files you have the right to use, such as subtitles fro
 ## Build
 
 ```bash
-./build.sh
+bash build.sh
 ```
 
 The app is created in `build/`. It is not notarized, so macOS may ask you to confirm before opening it.
@@ -30,7 +30,7 @@ The app is created in `build/`. It is not notarized, so macOS may ask you to con
 ## Tests
 
 ```bash
-scripts/test.sh
+bash scripts/test.sh
 ```
 
 Each file in `Tests/` is a small executable that checks one area, such as subtitle parsing, retry handling or the review flow. Tests use synthetic data only and never call the API.
